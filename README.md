@@ -18,6 +18,8 @@ cd client && npm run dev
 
 ### 2. 观察攻击效果
 - ✅ **XSS执行**: JavaScript代码在浏览器中执行
+  ![CleanShot 2025-09-15 at 15 56 34@2x](https://github.com/user-attachments/assets/039329a2-89c3-4d36-b9a9-fc288771c611)
+
 - ✅ **令牌窃取**: 攻击者获取认证令牌
 - ✅ **RCE**: 通过MCP代理执行系统命令
 
